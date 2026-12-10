@@ -18,7 +18,11 @@
       --success: #22c55e;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     body {
       font-family: Tahoma, "Vazirmatn", system-ui, -apple-system, sans-serif;
@@ -31,8 +35,12 @@
       line-height: 1.65;
     }
 
-    .container { max-width: 780px; margin: 0 auto; }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
 
+    /* Top Bar */
     .top-bar {
       display: flex;
       align-items: center;
@@ -61,7 +69,10 @@
       transition: transform 0.15s ease, background 0.15s ease;
     }
 
-    .channel-badge:hover { background: rgba(255, 106, 0, 0.22); transform: translateY(-1px); }
+    .channel-badge:hover {
+      background: rgba(255, 106, 0, 0.22);
+      transform: translateY(-1px);
+    }
 
     .psiphon-top {
       display: inline-flex;
@@ -85,6 +96,7 @@
       box-shadow: 0 0 12px var(--accent-glow);
     }
 
+    /* Hero Card */
     .hero {
       position: relative;
       border-radius: 22px;
@@ -95,8 +107,19 @@
       box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
     }
 
-    .hero-media { position: relative; width: 100%; max-height: 400px; overflow: hidden; }
-    .hero-media img.hero-bg { width: 100%; height: 400px; object-fit: cover; display: block; }
+    .hero-media {
+      position: relative;
+      width: 100%;
+      max-height: 400px;
+      overflow: hidden;
+    }
+
+    .hero-media img.hero-bg {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
 
     .hero-overlay {
       position: absolute;
@@ -113,16 +136,60 @@
       padding: 20px;
     }
 
+    .hero-brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hero-brand-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .hero-app-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 2px solid rgba(255, 138, 0, 0.7);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.65);
+      flex-shrink: 0;
+    }
+
     .hero h1 {
       font-size: 1.45rem;
       font-weight: 800;
       color: #fff;
       text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
       line-height: 1.25;
-      margin-bottom: 6px;
     }
 
-    .hero-sub { color: #e4e4e7; font-size: 0.88rem; margin-bottom: 13px; }
+    .hero-tag {
+      font-size: 0.78rem;
+      color: #ffbe80;
+      font-weight: 700;
+    }
+
+    .port-pill {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #09090b;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      direction: ltr;
+    }
+
+    .hero-sub {
+      color: #e4e4e7;
+      font-size: 0.88rem;
+      margin-bottom: 13px;
+    }
 
     .creds-trigger-btn {
       width: 100%;
@@ -143,8 +210,12 @@
       transition: transform 0.15s ease, filter 0.15s ease;
     }
 
-    .creds-trigger-btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .creds-trigger-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
 
+    /* Inline Credentials Panel */
     .creds-panel {
       display: none;
       padding: 14px 18px 18px;
@@ -153,7 +224,9 @@
       animation: fadeSlide 0.2s ease;
     }
 
-    .creds-panel.open { display: block; }
+    .creds-panel.open {
+      display: block;
+    }
 
     @keyframes fadeSlide {
       from { opacity: 0; transform: translateY(-6px); }
@@ -172,9 +245,21 @@
       margin-bottom: 10px;
     }
 
-    .cred-box:last-child { margin-bottom: 0; }
-    .cred-meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-    .cred-label { font-size: 0.76rem; color: var(--muted); }
+    .cred-box:last-child {
+      margin-bottom: 0;
+    }
+
+    .cred-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .cred-label {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
 
     .cred-value {
       font-family: Consolas, monospace;
@@ -186,6 +271,7 @@
       word-break: break-all;
     }
 
+    /* Buttons */
     .copy-btn {
       border: 1px solid rgba(255, 106, 0, 0.45);
       background: rgba(255, 106, 0, 0.15);
@@ -200,9 +286,19 @@
       transition: all 0.15s ease;
     }
 
-    .copy-btn:hover { background: var(--accent); color: #09090b; border-color: var(--accent); }
-    .copy-btn.copied { background: var(--success); border-color: var(--success); color: #07130b; }
+    .copy-btn:hover {
+      background: var(--accent);
+      color: #09090b;
+      border-color: var(--accent);
+    }
 
+    .copy-btn.copied {
+      background: var(--success);
+      border-color: var(--success);
+      color: #07130b;
+    }
+
+    /* Section Cards */
     .section-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -223,7 +319,11 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.07);
     }
 
-    .section-title { font-size: 1.05rem; font-weight: 800; color: var(--accent-2); }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--accent-2);
+    }
 
     .count-badge {
       font-size: 0.78rem;
@@ -233,6 +333,7 @@
       border-radius: 999px;
     }
 
+    /* Country Filter */
     .filter-row {
       display: flex;
       gap: 7px;
@@ -263,13 +364,19 @@
       font-weight: 700;
     }
 
-    .server-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
-
-    @media (min-width: 600px) {
-      .server-grid { grid-template-columns: repeat(2, 1fr); }
+    /* Server List */
+    .server-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
     }
 
-    /* Rotating Flash Border Around Each Server Card */
+    @media (min-width: 600px) {
+      .server-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
     .server-item {
       position: relative;
       display: flex;
@@ -280,7 +387,7 @@
       border-radius: 15px;
       padding: 12px 13px;
       overflow: hidden;
-      z-index: 0;
+      isolation: isolate;
       box-shadow: 0 4px 16px rgba(255, 106, 0, 0.14);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
@@ -319,6 +426,13 @@
       background: var(--card-2);
       border-radius: 13px;
       z-index: -1;
+      pointer-events: none;
+    }
+
+    .server-info,
+    .server-item .copy-btn {
+      position: relative;
+      z-index: 1;
     }
 
     @keyframes rotateServerFlash {
@@ -326,8 +440,16 @@
       100% { transform: rotate(360deg); }
     }
 
-    .server-info { min-width: 0; }
-    .server-country { font-size: 0.8rem; font-weight: 700; color: #ffd0a6; margin-bottom: 2px; }
+    .server-info {
+      min-width: 0;
+    }
+
+    .server-country {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #ffd0a6;
+      margin-bottom: 2px;
+    }
 
     .server-addr {
       font-family: Consolas, monospace;
@@ -339,6 +461,7 @@
       overflow-x: auto;
     }
 
+    /* Download Apps Section */
     .app-group {
       background: var(--card-2);
       border: 1px solid rgba(255, 106, 0, 0.2);
@@ -347,9 +470,25 @@
       margin-bottom: 12px;
     }
 
-    .app-group:last-child { margin-bottom: 0; }
-    .app-name { font-size: 0.96rem; font-weight: 800; color: #fff; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
-    .app-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .app-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .app-name {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .app-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
 
     .dl-btn {
       flex: 1 1 160px;
@@ -368,9 +507,19 @@
       transition: all 0.15s ease;
     }
 
-    .dl-btn:hover { background: var(--accent); color: #09090b; }
-    .footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 10px; }
+    .dl-btn:hover {
+      background: var(--accent);
+      color: #09090b;
+    }
 
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 10px;
+    }
+
+    /* Toast */
     .toast {
       position: fixed;
       bottom: 20px;
@@ -390,11 +539,329 @@
       pointer-events: none;
     }
 
-    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
   </style>
 </head>
 <body>
   <div class="container">
+    <!-- Top Channel & Psiphon / AzadiTunnel Logo Bar -->
     <div class="top-bar">
-      <a class="channel-badge" href="
+      <a class="channel-badge" href="https://t.me/vpnclientpro3" target="_blank" rel="noopener">
+        <span>📢</span>
+        <span>@vpnclientpro3</span>
+      </a>
 
+      <div class="psiphon-top" title="Psiphon Pro & AzadiTunnel">
+        <img class="psiphon-logo-img" src="/* BASE64_IMAGE_HERE */" alt="لوگو سایفون و آزادی تونل" />
+        <span>Psiphon Pro</span>
+      </div>
+    </div>
+
+    <!-- Hero with Both Embedded Images + Azadi Tunnel + Direct Username/Password Trigger -->
+    <section class="hero">
+      <div class="hero-media">
+        <img class="hero-bg" src="/* BASE64_IMAGE_HERE */" alt="بنر سایفون - @vpnclientpro3" />
+        <div class="hero-overlay">
+          <div class="hero-brand-row">
+            <div class="hero-brand-left">
+              <img class="hero-app-icon" src="/* BASE64_IMAGE_HERE */" alt="آزادی تونل و سایفون" />
+              <div>
+                <h1>آزادی تونل</h1>
+                <div class="hero-tag">AzadiTunnel • Psiphon Pro</div>
+              </div>
+            </div>
+            <span class="port-pill">HTTP^Psiphon | Port: 3128</span>
+          </div>
+
+          <p class="hero-sub">لیست سرورهای پروکسی HTTP با قابلیت کپی مجزا و دسترسی سریع به مشخصات اتصال</p>
+
+          <button type="button" class="creds-trigger-btn" id="toggleCredsBtn" onclick="toggleCreds()">
+            <span>🔐</span>
+            <span>دریافت یوزرنیم و پسورد</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Directly opens right on this card (Loads from external auth.txt) -->
+      <div class="creds-panel" id="credsPanel">
+        <div class="cred-box">
+          <div class="cred-meta">
+            <span class="cred-label">Username</span>
+            <span class="cred-value" id="usernameVal">در حال دریافت...</span>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyCred('usernameVal', this, 'یوزرنیم کپی شد')">
+            کپی یوزرنیم
+          </button>
+        </div>
+
+        <div class="cred-box">
+          <div class="cred-meta">
+            <span class="cred-label">Password</span>
+            <span class="cred-value" id="passwordVal">در حال دریافت...</span>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyCred('passwordVal', this, 'پسورد کپی شد')">
+            کپی پسورد
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HTTP Servers List -->
+    <section class="section-card">
+      <div class="section-header">
+        <h2 class="section-title">🌐 سرورهای HTTP (پورت 3128)</h2>
+        <span class="count-badge" id="serverCount">۲۸ سرور فعال</span>
+      </div>
+
+      <div class="filter-row" id="filterRow"></div>
+      <div class="server-grid" id="serverGrid"></div>
+    </section>
+
+    <!-- Download Apps Section in Exact Requested Order -->
+    <section class="section-card">
+      <div class="section-header">
+        <h2 class="section-title">📥 لینک دانلود برنامه‌ها</h2>
+        <span class="count-badge">@vpnclientpro3</span>
+      </div>
+
+      <!-- 1. AzadiTunnel -->
+      <div class="app-group">
+        <div class="app-name"><span>1.</span><span>AzadiTunnel</span></div>
+        <div class="app-links">
+          <a class="dl-btn" href="https://apps.apple.com/ca/app/azaditunnel/id6776486891" target="_blank" rel="noopener">
+            <span>🍎</span>
+            <span>دانلود iOS</span>
+          </a>
+          <a class="dl-btn" href="https://play.google.com/store/apps/details?id=com.azaditunnel.vpn" target="_blank" rel="noopener">
+            <span>🤖</span>
+            <span>دانلود Android</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 2. Psiphon -->
+      <div class="app-group">
+        <div class="app-name"><span>2.</span><span>Psiphon</span></div>
+        <div class="app-links">
+          <a class="dl-btn" href="https://t.me/vpnAndroid_2/1224?single" target="_blank" rel="noopener">
+            <span>🤖</span>
+            <span>دانلود Android</span>
+          </a>
+          <a class="dl-btn" href="https://t.me/vpnAndroid_2/1224?single" target="_blank" rel="noopener">
+            <span>💻</span>
+            <span>دانلود Windows</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3. شیروخورشید -->
+      <div class="app-group">
+        <div class="app-name"><span>3.</span><span>شیروخورشید</span></div>
+        <div class="app-links">
+          <a class="dl-btn" href="https://github.com/shirokhorshid/shirokhorshid-android/releases/tag/v2026.10.14-2c71930" target="_blank" rel="noopener">
+            <span>🌞</span>
+            <span>دانلود شیروخورشید (GitHub)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">آزادی تونل • HTTP^Psiphon • @vpnclientpro3</div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const PORT = "3128";
+    const AUTH_TXT_URL = "./auth.txt";
+    let credsLoaded = false;
+
+    const servers = [
+      { country: "TR", flag: "🇹🇷", ip: "188.132.173.35" },
+      { country: "TR", flag: "🇹🇷", ip: "188.132.173.36" },
+      { country: "CH", flag: "🇨🇭", ip: "92.39.53.115" },
+      { country: "CH", flag: "🇨🇭", ip: "92.39.53.116" },
+      { country: "AU", flag: "🇦🇺", ip: "118.127.62.190" },
+      { country: "AU", flag: "🇦🇺", ip: "118.127.62.189" },
+      { country: "DE", flag: "🇩🇪", ip: "5.45.184.151" },
+      { country: "DE", flag: "🇩🇪", ip: "5.45.184.152" },
+      { country: "DE", flag: "🇩🇪", ip: "5.45.184.13" },
+      { country: "DK", flag: "🇩🇰", ip: "82.103.130.74" },
+      { country: "DK", flag: "🇩🇰", ip: "82.103.130.73" },
+      { country: "FR", flag: "🇫🇷", ip: "194.102.180.156" },
+      { country: "FR", flag: "🇫🇷", ip: "194.102.180.157" },
+      { country: "IE", flag: "🇮🇪", ip: "38.180.151.218" },
+      { country: "IN", flag: "🇮🇳", ip: "65.20.71.73" },
+      { country: "IN", flag: "🇮🇳", ip: "103.215.216.43" },
+      { country: "JP", flag: "🇯🇵", ip: "38.34.185.11" },
+      { country: "JP", flag: "🇯🇵", ip: "38.34.185.12" },
+      { country: "NL", flag: "🇳🇱", ip: "185.126.34.99" },
+      { country: "SE", flag: "🇸🇪", ip: "188.126.73.154" },
+      { country: "SE", flag: "🇸🇪", ip: "188.126.73.153" },
+      { country: "SG", flag: "🇸🇬", ip: "194.102.181.166" },
+      { country: "SG", flag: "🇸🇬", ip: "194.102.181.167" },
+      { country: "UK", flag: "🇬🇧", ip: "88.150.151.101" },
+      { country: "USA", flag: "🇺🇸", ip: "37.221.112.226" },
+      { country: "USA", flag: "🇺🇸", ip: "163.123.140.26" },
+      { country: "UAE", flag: "🇦🇪", ip: "45.9.250.188" },
+      { country: "UAE", flag: "🇦🇪", ip: "45.9.250.189" }
+    ];
+
+    let activeFilter = "ALL";
+
+    async function loadCredsFromFile() {
+      if (credsLoaded) return;
+      const uEl = document.getElementById("usernameVal");
+      const pEl = document.getElementById("passwordVal");
+      try {
+        const res = await fetch(AUTH_TXT_URL + "?t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const text = await res.text();
+        let user = "";
+        let pass = "";
+        text.split(/\r?\n/).forEach(line => {
+          const clean = line.trim();
+          if (/^username\s*:/i.test(clean)) {
+            user = clean.replace(/^username\s*:/i, "").trim();
+          } else if (/^password\s*:/i.test(clean)) {
+            pass = clean.replace(/^password\s*:/i, "").trim();
+          }
+        });
+        if (!user || !pass) {
+          const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+          if (lines.length >= 2) {
+            user = user || lines[0];
+            pass = pass || lines[1];
+          }
+        }
+        uEl.textContent = user || "نامشخص";
+        pEl.textContent = pass || "نامشخص";
+        credsLoaded = Boolean(user && pass);
+      } catch (err) {
+        uEl.textContent = "خطا در خواندن فایل auth.txt";
+        pEl.textContent = "فایل auth.txt را کنار index.html قرار دهید";
+      }
+    }
+
+    function toggleCreds() {
+      const panel = document.getElementById("credsPanel");
+      const willOpen = !panel.classList.contains("open");
+      panel.classList.toggle("open");
+      if (willOpen) {
+        loadCredsFromFile();
+      }
+    }
+
+    function copyCred(elId, btnEl, successMsg) {
+      const val = document.getElementById(elId).textContent.trim();
+      if (!val || val.startsWith("در حال") || val.startsWith("خطا") || val.startsWith("فایل")) {
+        showToast("ابتدا صبر کنید تا یوزرنیم و پسورد از فایل خوانده شود");
+        return;
+      }
+      copyText(val, btnEl, successMsg);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+      }, 2100);
+    }
+
+    function copyText(text, btnEl, successMsg = "کپی شد") {
+      const finish = () => {
+        const prev = btnEl.textContent;
+        btnEl.textContent = "✓ کپی شد";
+        btnEl.classList.add("copied");
+        showToast(successMsg);
+        setTimeout(() => {
+          btnEl.textContent = prev;
+          btnEl.classList.remove("copied");
+        }, 1600);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(finish).catch(() => fallbackCopy(text, finish));
+      } else {
+        fallbackCopy(text, finish);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      cb();
+    }
+
+    function renderFilters() {
+      const filterRow = document.getElementById("filterRow");
+      const uniqueCountries = [];
+      const seen = new Set();
+
+      servers.forEach(s => {
+        if (!seen.has(s.country)) {
+          seen.add(s.country);
+          uniqueCountries.push({ code: s.country, flag: s.flag });
+        }
+      });
+
+      let html = `<button type="button" class="filter-chip ${activeFilter === "ALL" ? "active" : ""}" onclick="setFilter('ALL')">همه (${servers.length})</button>`;
+      uniqueCountries.forEach(c => {
+        const count = servers.filter(s => s.country === c.code).length;
+        const isActive = activeFilter === c.code ? "active" : "";
+        html += `<button type="button" class="filter-chip ${isActive}" onclick="setFilter('${c.code}')">${c.flag} ${c.code} (${count})</button>`;
+      });
+
+      filterRow.innerHTML = html;
+    }
+
+    function setFilter(code) {
+      activeFilter = code;
+      renderFilters();
+      renderServers();
+    }
+
+    function renderServers() {
+      const grid = document.getElementById("serverGrid");
+      const countBadge = document.getElementById("serverCount");
+      const list = activeFilter === "ALL"
+        ? servers
+        : servers.filter(s => s.country === activeFilter);
+
+      countBadge.textContent = `${list.length} سرور`;
+
+      grid.innerHTML = list.map((s, idx) => {
+        const endpoint = `${s.ip}:${PORT}`;
+        const delay = (idx * 0.18).toFixed(2);
+        return `
+          <div class="server-item" style="--delay: -${delay}s;">
+            <div class="server-info">
+              <div class="server-country">${s.flag} ${s.country}</div>
+              <div class="server-addr">${endpoint}</div>
+            </div>
+            <button type="button" class="copy-btn" onclick="copyText('${endpoint}', this, 'سرور ${endpoint} کپی شد')">
+              کپی سرور
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    renderFilters();
+    renderServers();
+  </script>
+</body>
+</html>
