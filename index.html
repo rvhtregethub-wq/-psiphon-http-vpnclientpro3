@@ -675,39 +675,39 @@
   <div class="toast" id="toast"></div>
 
   <script>
-    const PORT = "3128";
+    const PORT = "8080";
     const AUTH_TXT_URL = "./auth.txt";
     let credsLoaded = false;
 
     const servers = [
-      { country: "TR", flag: "🇹🇷", ip: "188.132.173.35" },
-      { country: "TR", flag: "🇹🇷", ip: "188.132.173.36" },
-      { country: "CH", flag: "🇨🇭", ip: "92.39.53.115" },
-      { country: "CH", flag: "🇨🇭", ip: "92.39.53.116" },
-      { country: "AU", flag: "🇦🇺", ip: "118.127.62.190" },
-      { country: "AU", flag: "🇦🇺", ip: "118.127.62.189" },
-      { country: "DE", flag: "🇩🇪", ip: "5.45.184.151" },
-      { country: "DE", flag: "🇩🇪", ip: "5.45.184.152" },
-      { country: "DE", flag: "🇩🇪", ip: "5.45.184.13" },
-      { country: "DK", flag: "🇩🇰", ip: "82.103.130.74" },
-      { country: "DK", flag: "🇩🇰", ip: "82.103.130.73" },
-      { country: "FR", flag: "🇫🇷", ip: "194.102.180.156" },
-      { country: "FR", flag: "🇫🇷", ip: "194.102.180.157" },
+      { country: "AT", flag: "🇦🇹", ip: "at-wie.pvdata.host" },
+      { country: "BG", flag: "🇧🇬", ip: "bg-sof.pvdata.host" },
+      { country: "IM", flag: "🇮🇲", ip: "im-bal.pvdata.host" },
+      { country: "CH", flag: "🇨🇭", ip: "ch-zur.pvdata.host" },
+      { country: "HU", flag: "🇭🇺", ip: "hu-bud.pvdata.host" },
+      { country: "AU", flag: "🇦🇺", ip: "is-rey.pvdata.host" },
+      { country: "FI", flag: "🇫🇮", ip: "fi-esp.pvdata.host" },
+      { country: "UA", flag: "🇺🇦", ip: "ua-nik.pvdata.host" },
+      { country: "DE", flag: "🇩🇪", ip: "210.2.64.5" },
+      { country: "MX", flag: "🇲🇽", ip: "190.60.16.28" },
+      { country: "DK", flag: "🇩🇰", ip: "no-osl.pvdata.host" },
+      { country: "FR", flag: "🇫🇷", ip: "ee-tal.pvdata.host" },
+      { country: "Pl", flag: "🇵🇱", ip: "pl-tor.pvdata.host" },
       { country: "IE", flag: "🇮🇪", ip: "38.180.151.218" },
-      { country: "IN", flag: "🇮🇳", ip: "65.20.71.73" },
-      { country: "IN", flag: "🇮🇳", ip: "103.215.216.43" },
-      { country: "JP", flag: "🇯🇵", ip: "38.34.185.11" },
-      { country: "JP", flag: "🇯🇵", ip: "38.34.185.12" },
+      { country: "IN", flag: "🇮🇳", ip: "201.217.220.27" },
+      { country: "PT", flag: "🇵🇹", ip: "195.177.216.83" },
+      { country: "JP", flag: "🇯🇵", ip: "jp-tok.pvdata.host" },
+      { country: "KR", flag: "🇰🇷", ip: "92.223.73.37" },
       { country: "NL", flag: "🇳🇱", ip: "185.126.34.99" },
-      { country: "SE", flag: "🇸🇪", ip: "188.126.73.154" },
-      { country: "SE", flag: "🇸🇪", ip: "188.126.73.153" },
-      { country: "SG", flag: "🇸🇬", ip: "194.102.181.166" },
-      { country: "SG", flag: "🇸🇬", ip: "194.102.181.167" },
-      { country: "UK", flag: "🇬🇧", ip: "88.150.151.101" },
-      { country: "USA", flag: "🇺🇸", ip: "37.221.112.226" },
-      { country: "USA", flag: "🇺🇸", ip: "163.123.140.26" },
-      { country: "UAE", flag: "🇦🇪", ip: "45.9.250.188" },
-      { country: "UAE", flag: "🇦🇪", ip: "45.9.250.189" }
+      { country: "SE", flag: "🇸🇪", ip: "se-got.pvdata.host" },
+      { country: "BE", flag: "🇧🇪", ip: "185.104.186.211" },
+      { country: "AR", flag: "🇦🇷", ip: "181.119.160.59" },
+      { country: "MD", flag: "🇲🇩", ip: "178.17.172.99" },
+      { country: "UK", flag: "🇬🇧", ip: "uk-lon.pvdata.host" },
+      { country: "USA", flag: "🇺🇸", ip: "us-los.pvdata.host" },
+      { country: "USA", flag: "🇺🇸", ip: "us-sea.pvdata.host" },
+      { country: "UAE", flag: "🇦🇪", ip: "ae-dub.pvdata.host" },
+      { country: "UAE", flag: "🇦🇪", ip: "za-joh.pvdata.host" }
     ];
 
     let activeFilter = "ALL";
