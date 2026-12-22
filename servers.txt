@@ -1,0 +1,25 @@
+🇦🇹 اتریش (وین) | at-wie.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇧🇬 بلغارستان (صوفیه) | bg-sof.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇮🇲 جزیره من (بالاسالا) | im-bal.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇭🇺 مجارستان (بوداپست) | hu-bud.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇮🇱 اسرائیل (تل‌آویو) | il-tel.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇱🇺 لوکزامبورگ | lu-lux.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇨🇭 سوئیس (زوریخ) | ch-zur.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇸🇪 سوئد (گوتنبرگ) | se-got.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇫🇮 فنلاند (اسپو) | fi-esp.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇪🇪 استونی (تالین) | ee-tal.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇮🇸 ایسلند (ریکیاویک) | is-rey.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇯🇵 ژاپن (توکیو) | jp-tok.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇵🇱 لهستان (تورون) | pl-tor.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇳🇴 نروژ (اسلو) | no-osl.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇹🇷 ترکیه (استانبول) | tr-ist.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇦🇪 امارات (دبی) | ae-dub.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇬🇧 بریتانیا (لندن) | uk-lon.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇺🇦 اوکراین (میکولایف) | ua-nik.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇺🇸 آمریکا (سیاتل) | us-sea.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇺🇸 آمریکا (لس‌آنجلس) | us-los.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇺🇸 آمریکا (آتلانتا) | us-atl.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA55vM | Rosita212
+🇺🇸 آمریکا (دنور) | us-den.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇺🇸 آمریکا (نیویورک) | us-nyc.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇺🇸 آمریکا (میامی) | us-mia.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
+🇿🇦 آفریقای جنوبی (ژوهانسبورگ) | za-joh.pvdata.host | 8080 | aNr3RUwFtsDyGFPmVW3KA5vM | Rosita212
